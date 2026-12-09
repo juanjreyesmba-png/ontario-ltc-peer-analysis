@@ -312,7 +312,7 @@ async function fetchJSON(url, options) {
     $("report-list").replaceChildren(msg);
     return;
   }
-  if (location.hostname.endsWith(".chatgpt.site")) {
+  if (location.protocol === "https:") {
     try {
       const latest = await fetchJSON(remoteIndex, { cache: "no-cache", signal: AbortSignal.timeout(6000) });
       if (latest.checked > checked) setData(latest);

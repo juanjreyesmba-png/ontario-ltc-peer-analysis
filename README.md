@@ -85,4 +85,4 @@ Peer comparison is descriptive and does not establish causation. Suppressed and 
 
 Explore Ministry inspection reports for the three County of Lambton homes. Filter by home, year, type or finding and open the official report behind each result.
 
-[Open the public demo](https://lambton-inspection-explorer.twoone570.chatgpt.site) · [Demo source and refresh instructions](inspection-demo/README.md)
+[Open the demo on GitHub Pages](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/) · [Demo source and refresh instructions](inspection-demo/README.md)

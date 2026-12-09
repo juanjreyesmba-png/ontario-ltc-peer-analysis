@@ -2,7 +2,7 @@
 
 Search current and historical Ministry inspection records for Lambton Meadowview Villa, Marshall Gowland Manor and North Lambton Lodge. Filter by home, year, inspection type and recorded result. Search topics or inspection numbers, select a report to inspect it, and follow its official Ministry link. Export CSV uses every matching row across the result pages. Share view retains the selected filters, page, sort order and open record.
 
-[Open the public demo](https://lambton-inspection-explorer.twoone570.chatgpt.site)
+[Open the demo on GitHub Pages](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/) · [Try a search for training](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/?q=training)
 
 ## Run the demo locally
 
@@ -12,7 +12,7 @@ From the repository root, run the following command and open `http://localhost:8
 python3 -m http.server 8000 --directory inspection-demo
 ```
 
-The browser interface uses plain HTML, CSS and JavaScript. The data files are included in the project. A static web host can serve this directory as-is.
+The browser interface uses plain HTML, CSS and JavaScript. The data files are included in the project. GitHub Pages serves the published files from the root of the `gh-pages` branch. The source lives in `inspection-demo/` on `main`.
 
 ## Data and refresh
 
