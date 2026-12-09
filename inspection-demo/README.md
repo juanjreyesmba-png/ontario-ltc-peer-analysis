@@ -20,7 +20,9 @@ The initial snapshot was checked December 9, 2026. It includes the 50 dated repo
 
 Inspection reasons, such as complaints, and findings, such as written notifications, are separate fields. Result labels describe what a report recorded when issued. An order’s current status requires the Ministry’s subsequent records. A report can have several types and results. Some Ministry headings vary in punctuation, spelling or case. The interface standardizes common labels for display and search. Earlier reports may leave the public listing.
 
-To refresh the snapshot from the official pages, run these commands from the repository root. Installation of Chromium's system dependencies may require platform-specific setup.
+GitHub Actions refreshes the index weekly and when the home registry or collector changes. To run it on demand, choose **Actions → Refresh LTC inspection demo → Run workflow**. A failed refresh preserves the last complete index. [Open the refresh workflow](https://github.com/juanjreyesmba-png/ontario-ltc-peer-analysis/actions/workflows/refresh-inspection-demo.yml)
+
+To refresh the snapshot locally, run these commands from the repository root. Installation of Chromium's system dependencies may require platform-specific setup.
 
 ```sh
 python3 -m pip install "playwright==1.62.0"

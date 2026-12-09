@@ -2,6 +2,12 @@ name: Refresh LTC inspection demo
 
 "on":
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh-inspection-demo.yml"
+      - "inspection-demo/data/homes.json"
+      - "inspection-demo/scripts/refresh_inspections.py"
   schedule:
     - cron: "17 10 * * 1"
 
