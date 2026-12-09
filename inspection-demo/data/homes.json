@@ -1,0 +1,29 @@
+[
+  {
+    "id": "M547",
+    "name": "Lambton Meadowview Villa",
+    "city": "Petrolia",
+    "address": "3958 Petrolia Line, R.R. #4",
+    "cmiFacilityCode": "51243",
+    "reportsUrl": "https://publicreports.mltc.gov.on.ca/reports?home=M547",
+    "profileUrl": "https://www.ontario.ca/locations/longtermcare/homes/M547-lambton-meadowview-villa/"
+  },
+  {
+    "id": "M613",
+    "name": "Marshall Gowland Manor",
+    "city": "Sarnia",
+    "address": "749 Devine Street",
+    "cmiFacilityCode": "54484",
+    "reportsUrl": "https://publicreports.mltc.gov.on.ca/reports?guestUserLang=en-CA&home=M613",
+    "profileUrl": "https://www.ontario.ca/locations/longtermcare/homes/M613-marshall-gowland-manor/"
+  },
+  {
+    "id": "M559",
+    "name": "North Lambton Lodge",
+    "city": "Forest",
+    "address": "39 Morris Street, R.R. #6",
+    "cmiFacilityCode": "51240",
+    "reportsUrl": "https://publicreports.mltc.gov.on.ca/reports?guestUserLang=en-CA&home=M559",
+    "profileUrl": "https://www.ontario.ca/locations/longtermcare/homes/M559-north-lambton-lodge/"
+  }
+]

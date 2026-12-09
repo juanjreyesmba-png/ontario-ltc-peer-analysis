@@ -80,3 +80,9 @@ The workflow will:
 For eight indicators, a lower rate is generally preferable. For Improved Physical Functioning in Long-Term Care, a higher rate is preferable. The scripts retain the original rates and calculate a direction-aware performance percentile.
 
 Peer comparison is descriptive and does not establish causation. Suppressed and unavailable CIHI values remain missing and are never replaced with zero.
+
+## Inspection report demo
+
+Explore Ministry inspection reports for the three County of Lambton homes. Filter by home, year, type or finding and open the official report behind each result.
+
+[Open the public demo](https://lambton-inspection-explorer.twoone570.chatgpt.site) · [Demo source and refresh instructions](inspection-demo/README.md)

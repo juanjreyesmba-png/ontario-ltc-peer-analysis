@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173c37">
+  <meta property="og:title" content="Inspection explorer · Lambton Care Records">
+  <meta property="og:description" content="Explore the Ministry’s public inspection records for three County of Lambton long-term care homes.">
+  <meta property="og:type" content="website">
+  <meta name="description" content="Search public Ontario long-term care inspection reports for three County of Lambton homes, explore recorded findings and open the original Ministry reports.">
+  <title>Inspection explorer · Lambton Care Records</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#reports">Skip to reports</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="brand" href="./" aria-label="Lambton Care Records home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Lambton Care Records</span></a>
+      <nav aria-label="Site navigation">
+        <button id="about-button" class="nav-link" type="button">About the data</button>
+        <button id="share-button" class="mast-button" type="button"><span class="icon link-icon" aria-hidden="true"></span>Share view</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="overline">Ontario long-term care</p>
+          <h1 id="page-title">Inspection explorer</h1>
+          <p class="lede">Explore public inspection reports, findings and orders for three County of Lambton care homes.</p>
+          <p class="source-stamp"><span class="verified-mark" aria-hidden="true">✓</span><span id="checked-stamp">Ontario Ministry of Long-Term Care records</span></p>
+        </div>
+        <div class="activity">
+          <div class="activity-head"><h2>Reports by year</h2><span id="chart-scope">All homes</span></div>
+          <div class="chart" id="year-chart" role="group" aria-label="Filter reports by year"></div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap workspace">
+      <aside class="sidebar" aria-label="Home selection">
+        <div class="home-head"><h2>Care homes</h2></div>
+        <div id="homes" class="home-list" role="group" aria-label="Choose a care home"></div>
+        <section id="home-context" class="home-context" aria-label="Directory information"></section>
+      </aside>
+      <section class="results" id="reports" aria-labelledby="reports-heading" tabindex="-1">
+        <div class="results-heading">
+          <h2 id="reports-heading">Inspection reports</h2>
+          <button id="export-button" class="outline-button" type="button" disabled><span class="icon export-icon" aria-hidden="true"></span>Export CSV</button>
+        </div>
+        <form id="filters" class="filters" role="search" aria-label="Filter inspection reports">
+          <label class="query-label"><span class="sr-only">Search reports by home, topic or inspection number</span><span class="icon search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search by home, topic or inspection number" autocomplete="off"></label>
+          <div class="filter-line">
+            <label class="select-box"><span>Year</span><select id="year"><option value="">All years</option></select></label>
+            <label class="select-box"><span>Inspection type</span><select id="type"><option value="">All types</option></select></label>
+            <label class="select-box"><span>Result</span><select id="result"><option value="">All results</option></select></label>
+            <button type="button" id="clear-filters" class="text-button" hidden>Clear filters</button>
+          </div>
+        </form>
+        <div class="list-meta">
+          <span id="result-count" role="status" aria-live="polite">Loading reports…</span>
+          <button type="button" class="sort-button" id="sort-button">Newest first</button>
+        </div>
+        <div id="report-list" class="report-list"></div>
+        <div id="pager" class="pager" hidden>
+          <span id="page-info"></span>
+          <div><button id="prev" class="outline-button" type="button">Previous</button><button id="next" class="outline-button" type="button">Next</button></div>
+        </div>
+        <noscript><p>Enable JavaScript to filter reports, or <a href="https://publicreports.mltc.gov.on.ca/">visit Ontario’s inspection portal</a>.</p></noscript>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><span>Lambton Care Records</span><a href="https://publicreports.mltc.gov.on.ca/" target="_blank" rel="noopener">Ministry inspection portal</a></div></footer>
+  <dialog id="record-dialog" aria-labelledby="record-title">
+    <div class="dialog-top"><span class="overline">Inspection record</span><button class="close-button" type="button" data-close aria-label="Close inspection record">×</button></div>
+    <h2 id="record-title"></h2><p id="record-home" class="dialog-sub"></p>
+    <div id="record-details"></div>
+    <div class="dialog-actions"><a id="original-report" class="primary-button" target="_blank" rel="noopener">Read Ministry report</a><button id="copy-report" class="outline-button" type="button">Share this record</button></div>
+  </dialog>
+  <dialog id="about-dialog" aria-labelledby="about-title">
+    <div class="dialog-top"><span class="overline">Sources and coverage</span><button class="close-button" type="button" data-close aria-label="Close about the data">×</button></div>
+    <h2 id="about-title">About the data</h2>
+    <p>This independent demo indexes reports published by the Ontario Ministry of Long-Term Care for three County of Lambton homes. Each record links to the original report.</p>
+    <h3>Reading a record</h3><p>An inspection type describes why inspectors visited. The result and topic labels come from the report’s inspection results section. A report may have several types and findings. The Ministry report gives the full wording and the status at the time of inspection.</p>
+    <h3>Coverage</h3><p id="about-coverage"></p>
+    <p>Ontario says reports appear within 30 days of inspection completion. For historical reports missing from the portal, contact the Ministry with the home name and date range.</p>
+    <div class="source-links"><a href="https://publicreports.mltc.gov.on.ca/" target="_blank" rel="noopener">Ministry reporting portal</a><a href="https://ltchomes.net/LTCHPORTAL/Content/Snippets/20260615-2-inspection-reports-faqs-en.pdf" target="_blank" rel="noopener">Ministry FAQ</a><a href="https://github.com/juanjreyesmba-png/ontario-ltc-peer-analysis/tree/main/inspection-demo" target="_blank" rel="noopener">GitHub project</a></div>
+  </dialog>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <div class="dialog-top"><span class="overline">Share this view</span><button class="close-button" type="button" data-close aria-label="Close share link">×</button></div>
+    <h2 id="share-title">Copy this link</h2><p>Anyone with the link can open this selection.</p><label class="share-label">View link<input id="share-url" readonly></label>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
