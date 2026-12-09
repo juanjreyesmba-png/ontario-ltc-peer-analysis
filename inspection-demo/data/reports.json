@@ -151,20 +151,6 @@
       "url": "https://publicreports.mltc.gov.on.ca/reportDetails?detailId=a1vOH000000FmQvYAK&homeId=M613&guestUserLang=en-CA"
     },
     {
-      "home": "M559",
-      "date": "2026-05-01",
-      "id": "a1vOH000000FmPJYA0",
-      "number": "2026-1572-0002",
-      "types": [
-        "Proactive compliance"
-      ],
-      "results": [
-        "No findings of non-compliance"
-      ],
-      "topics": [],
-      "url": "https://publicreports.mltc.gov.on.ca/reportDetails?detailId=a1vOH000000FmPJYA0&homeId=M559&guestUserLang=en-CA"
-    },
-    {
       "home": "M547",
       "date": "2026-05-01",
       "id": "a1vOH000000FZIPYA4",
@@ -180,6 +166,20 @@
         "Administration of Drugs"
       ],
       "url": "https://publicreports.mltc.gov.on.ca/reportDetails?detailId=a1vOH000000FZIPYA4&homeId=M547&guestUserLang=en-CA"
+    },
+    {
+      "home": "M559",
+      "date": "2026-05-01",
+      "id": "a1vOH000000FmPJYA0",
+      "number": "2026-1572-0002",
+      "types": [
+        "Proactive compliance"
+      ],
+      "results": [
+        "No findings of non-compliance"
+      ],
+      "topics": [],
+      "url": "https://publicreports.mltc.gov.on.ca/reportDetails?detailId=a1vOH000000FmPJYA0&homeId=M559&guestUserLang=en-CA"
     },
     {
       "home": "M613",
