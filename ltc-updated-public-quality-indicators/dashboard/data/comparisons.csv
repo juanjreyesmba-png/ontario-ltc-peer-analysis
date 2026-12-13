@@ -1,0 +1,136 @@
+﻿home,fiscal_year,indicator,indicator_label,preferred,home_status,annual_change_pp,ontario_gap_pp,ontario_status,peer_gap_pp,peer_reporting,peer_total,peer_met_or_exceeded_pct,municipal_gap_pp,municipal_reporting,municipal_total,municipal_met_or_exceeded_pct
+Lambton Meadowview Villa,2020–2021,falls,Falls in the Last 30 Days,lower,Reported,,3.3,Reported,0.5,9,10,44.4,-0.1,10,10,50.0
+Lambton Meadowview Villa,2020–2021,pain,Experiencing Pain,lower,Reported,,-1.3,Reported,1.5,9,10,44.4,-0.55,10,10,50.0
+Lambton Meadowview Villa,2020–2021,worse_pain,Experiencing Worsened Pain,lower,Reported,,4.3,Reported,1.2,9,10,33.3,-0.3,10,10,50.0
+Lambton Meadowview Villa,2020–2021,ulcer,Worsened Pressure Ulcer,lower,Reported,,-0.1,Reported,-0.6,9,10,66.7,-0.75,10,10,70.0
+Lambton Meadowview Villa,2020–2021,mood,Worsened Depressive Mood,lower,Reported,,-12.3,Reported,-24.4,9,10,100.0,-24.2,10,10,100.0
+Lambton Meadowview Villa,2020–2021,decline,Worsened Physical Functioning,lower,Reported,,-3.9,Reported,-5.2,9,10,100.0,-4.95,10,10,100.0
+Lambton Meadowview Villa,2020–2021,improve,Improved Physical Functioning,higher,Reported,,1.3,Reported,-7.0,9,10,11.1,-4.6,10,10,10.0
+Lambton Meadowview Villa,2020–2021,restraint,Restraint Use,lower,Reported,,-2.1,Reported,-0.9,9,10,88.9,-1.1,10,10,80.0
+Lambton Meadowview Villa,2020–2021,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,,8.4,Reported,9.1,9,10,11.1,11.55,10,10,10.0
+Lambton Meadowview Villa,2021–2022,falls,Falls in the Last 30 Days,lower,Reported,-0.3,3.5,Reported,0.1,9,10,44.4,-1.65,10,10,60.0
+Lambton Meadowview Villa,2021–2022,pain,Experiencing Pain,lower,Reported,3.8,2.8,Reported,1.6,9,10,22.2,2.75,10,10,10.0
+Lambton Meadowview Villa,2021–2022,worse_pain,Experiencing Worsened Pain,lower,Reported,2.6,7.4,Reported,5.2,9,10,33.3,1.1,10,10,50.0
+Lambton Meadowview Villa,2021–2022,ulcer,Worsened Pressure Ulcer,lower,Reported,1.0,1.0,Reported,1.5,9,10,33.3,0.9,10,10,30.0
+Lambton Meadowview Villa,2021–2022,mood,Worsened Depressive Mood,lower,Reported,5.4,-6.2,Reported,-14.0,9,10,100.0,-14.55,10,10,100.0
+Lambton Meadowview Villa,2021–2022,decline,Worsened Physical Functioning,lower,Reported,-1.1,-4.4,Reported,-4.2,9,10,88.9,-5.35,10,10,90.0
+Lambton Meadowview Villa,2021–2022,improve,Improved Physical Functioning,higher,Reported,3.7,4.6,Reported,-1.3,9,10,33.3,-1.65,10,10,40.0
+Lambton Meadowview Villa,2021–2022,restraint,Restraint Use,lower,Reported,-0.1,-1.9,Reported,-0.3,9,10,88.9,-0.25,10,10,80.0
+Lambton Meadowview Villa,2021–2022,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,9.9,16.5,Reported,20.4,9,10,11.1,21.0,10,10,10.0
+Lambton Meadowview Villa,2022–2023,falls,Falls in the Last 30 Days,lower,Reported,0.2,3.4,Reported,0.4,9,10,33.3,0.5,10,10,30.0
+Lambton Meadowview Villa,2022–2023,pain,Experiencing Pain,lower,Reported,-5.6,-2.5,Reported,-2.8,9,10,66.7,-2.9,10,10,70.0
+Lambton Meadowview Villa,2022–2023,worse_pain,Experiencing Worsened Pain,lower,Reported,-7.3,0.4,Reported,-3.4,9,10,77.8,-3.65,10,10,80.0
+Lambton Meadowview Villa,2022–2023,ulcer,Worsened Pressure Ulcer,lower,Reported,-2.0,-1.0,Reported,-1.6,9,10,100.0,-1.05,10,10,90.0
+Lambton Meadowview Villa,2022–2023,mood,Worsened Depressive Mood,lower,Reported,-3.3,-9.0,Reported,-13.4,9,10,100.0,-15.65,10,10,100.0
+Lambton Meadowview Villa,2022–2023,decline,Worsened Physical Functioning,lower,Reported,3.1,-1.1,Reported,-2.6,9,10,55.6,-3.45,10,10,60.0
+Lambton Meadowview Villa,2022–2023,improve,Improved Physical Functioning,higher,Reported,-3.4,1.7,Reported,-6.1,9,10,22.2,-5.75,10,10,20.0
+Lambton Meadowview Villa,2022–2023,restraint,Restraint Use,lower,Reported,0.4,-1.1,Reported,-0.6,9,10,55.6,0.35,10,10,40.0
+Lambton Meadowview Villa,2022–2023,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,-6.1,10.3,Reported,14.3,9,10,22.2,12.9,10,10,20.0
+Lambton Meadowview Villa,2023–2024,falls,Falls in the Last 30 Days,lower,Reported,4.6,7.9,Reported,4.9,9,10,11.1,5.3,10,10,10.0
+Lambton Meadowview Villa,2023–2024,pain,Experiencing Pain,lower,Reported,1.3,-1.4,Reported,-1.6,9,10,77.8,-1.2,10,10,70.0
+Lambton Meadowview Villa,2023–2024,worse_pain,Experiencing Worsened Pain,lower,Reported,-2.3,-2.3,Reported,-5.6,9,10,88.9,-6.05,10,10,90.0
+Lambton Meadowview Villa,2023–2024,ulcer,Worsened Pressure Ulcer,lower,Reported,0.2,-0.7,Reported,-1.4,9,10,100.0,-1.55,10,10,100.0
+Lambton Meadowview Villa,2023–2024,mood,Worsened Depressive Mood,lower,Reported,-1.5,-10.5,Reported,-13.1,9,10,100.0,-14.9,10,10,100.0
+Lambton Meadowview Villa,2023–2024,decline,Worsened Physical Functioning,lower,Reported,-2.5,-3.5,Reported,-5.3,9,10,66.7,-5.5,10,10,80.0
+Lambton Meadowview Villa,2023–2024,improve,Improved Physical Functioning,higher,Reported,3.8,5.9,Reported,-3.4,9,10,22.2,-3.55,10,10,30.0
+Lambton Meadowview Villa,2023–2024,restraint,Restraint Use,lower,Reported,-0.5,-1.3,Reported,-0.6,9,10,77.8,-0.25,10,10,70.0
+Lambton Meadowview Villa,2023–2024,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,-4.2,6.8,Reported,5.3,9,10,22.2,6.7,10,10,20.0
+Lambton Meadowview Villa,2024–2025,falls,Falls in the Last 30 Days,lower,Reported,2.8,11.1,Reported,9.05,10,10,0.0,9.05,10,10,0.0
+Lambton Meadowview Villa,2024–2025,pain,Experiencing Pain,lower,Reported,-0.5,-1.9,Reported,-3.2,10,10,80.0,-2.75,10,10,70.0
+Lambton Meadowview Villa,2024–2025,worse_pain,Experiencing Worsened Pain,lower,Reported,4.8,2.7,Reported,-2.55,10,10,70.0,-1.8,10,10,70.0
+Lambton Meadowview Villa,2024–2025,ulcer,Worsened Pressure Ulcer,lower,Reported,1.9,1.3,Reported,0.45,10,10,50.0,1.2,10,10,40.0
+Lambton Meadowview Villa,2024–2025,mood,Worsened Depressive Mood,lower,Reported,2.4,-7.1,Reported,-15.9,10,10,80.0,-13.85,10,10,80.0
+Lambton Meadowview Villa,2024–2025,decline,Worsened Physical Functioning,lower,Reported,4.3,0.7,Reported,0.85,10,10,50.0,-1.5,10,10,60.0
+Lambton Meadowview Villa,2024–2025,improve,Improved Physical Functioning,higher,Reported,-5.0,0.9,Reported,-7.45,10,10,10.0,-7.65,10,10,10.0
+Lambton Meadowview Villa,2024–2025,restraint,Restraint Use,lower,Reported,-0.5,-1.4,Reported,-0.95,10,10,100.0,-0.45,10,10,100.0
+Lambton Meadowview Villa,2024–2025,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,-15.7,-8.1,Reported,-13.35,10,10,80.0,-13.35,10,10,80.0
+Marshall Gowland Manor,2020–2021,falls,Falls in the Last 30 Days,lower,Reported,,1.4,Reported,1.0,9,10,33.3,1.35,10,10,40.0
+Marshall Gowland Manor,2020–2021,pain,Experiencing Pain,lower,Reported,,-3.6,Reported,-2.5,9,10,77.8,-2.0,10,10,90.0
+Marshall Gowland Manor,2020–2021,worse_pain,Experiencing Worsened Pain,lower,Reported,,0.3,Reported,1.9,9,10,44.4,0.0,10,10,50.0
+Marshall Gowland Manor,2020–2021,ulcer,Worsened Pressure Ulcer,lower,Reported,,-0.1,Reported,-0.1,9,10,66.7,0.7,10,10,30.0
+Marshall Gowland Manor,2020–2021,mood,Worsened Depressive Mood,lower,Reported,,1.3,Reported,-3.0,9,10,55.6,-4.9,10,10,60.0
+Marshall Gowland Manor,2020–2021,decline,Worsened Physical Functioning,lower,Reported,,4.8,Reported,2.0,9,10,33.3,2.25,10,10,30.0
+Marshall Gowland Manor,2020–2021,improve,Improved Physical Functioning,higher,Reported,,-5.7,Reported,-8.5,9,10,0.0,-0.65,10,10,50.0
+Marshall Gowland Manor,2020–2021,restraint,Restraint Use,lower,Reported,,4.5,Reported,5.2,9,10,11.1,5.05,10,10,20.0
+Marshall Gowland Manor,2020–2021,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,,6.1,Reported,3.6,9,10,22.2,7.45,10,10,20.0
+Marshall Gowland Manor,2021–2022,falls,Falls in the Last 30 Days,lower,Reported,-1.3,0.6,Reported,-0.9,9,10,55.6,1.95,10,10,40.0
+Marshall Gowland Manor,2021–2022,pain,Experiencing Pain,lower,Reported,0.8,-2.5,Reported,-2.0,9,10,77.8,-0.5,10,10,60.0
+Marshall Gowland Manor,2021–2022,worse_pain,Experiencing Worsened Pain,lower,Reported,1.0,1.8,Reported,3.3,9,10,22.2,2.0,10,10,40.0
+Marshall Gowland Manor,2021–2022,ulcer,Worsened Pressure Ulcer,lower,Reported,2.2,2.2,Reported,2.2,9,10,0.0,2.25,10,10,10.0
+Marshall Gowland Manor,2021–2022,mood,Worsened Depressive Mood,lower,Reported,-1.3,0.7,Reported,-3.1,9,10,55.6,-2.45,10,10,60.0
+Marshall Gowland Manor,2021–2022,decline,Worsened Physical Functioning,lower,Reported,-1.4,4.0,Reported,0.1,9,10,44.4,7.65,10,10,40.0
+Marshall Gowland Manor,2021–2022,improve,Improved Physical Functioning,higher,Reported,-1.7,-7.8,Reported,-14.3,9,10,11.1,-2.5,10,10,50.0
+Marshall Gowland Manor,2021–2022,restraint,Restraint Use,lower,Reported,-2.6,2.2,Reported,2.9,9,10,11.1,2.55,10,10,20.0
+Marshall Gowland Manor,2021–2022,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,-2.0,2.3,Reported,4.3,9,10,22.2,4.35,10,10,30.0
+Marshall Gowland Manor,2022–2023,falls,Falls in the Last 30 Days,lower,Reported,5.1,5.4,Reported,5.4,9,10,22.2,5.7,10,10,30.0
+Marshall Gowland Manor,2022–2023,pain,Experiencing Pain,lower,Reported,-1.0,-3.2,Reported,-1.7,9,10,88.9,-0.55,10,10,70.0
+Marshall Gowland Manor,2022–2023,worse_pain,Experiencing Worsened Pain,lower,Reported,-5.2,-3.1,Reported,-4.6,9,10,88.9,-2.8,10,10,90.0
+Marshall Gowland Manor,2022–2023,ulcer,Worsened Pressure Ulcer,lower,Reported,-2.3,-0.1,Reported,-0.4,9,10,77.8,0.0,10,10,50.0
+Marshall Gowland Manor,2022–2023,mood,Worsened Depressive Mood,lower,Reported,-0.3,0.9,Reported,-4.4,9,10,77.8,-1.6,10,10,50.0
+Marshall Gowland Manor,2022–2023,decline,Worsened Physical Functioning,lower,Reported,2.3,6.5,Reported,2.2,9,10,44.4,7.0,10,10,20.0
+Marshall Gowland Manor,2022–2023,improve,Improved Physical Functioning,higher,Reported,-6.5,-13.8,Reported,-20.8,9,10,0.0,-9.45,10,10,0.0
+Marshall Gowland Manor,2022–2023,restraint,Restraint Use,lower,Reported,-0.1,2.5,Reported,3.0,9,10,11.1,2.7,10,10,20.0
+Marshall Gowland Manor,2022–2023,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,8.5,10.7,Reported,8.0,9,10,11.1,13.55,10,10,10.0
+Marshall Gowland Manor,2023–2024,falls,Falls in the Last 30 Days,lower,Reported,-2.3,3.0,Reported,2.05,10,10,40.0,3.85,10,10,30.0
+Marshall Gowland Manor,2023–2024,pain,Experiencing Pain,lower,Reported,0.8,-2.6,Reported,-2.85,10,10,80.0,0.5,10,10,40.0
+Marshall Gowland Manor,2023–2024,worse_pain,Experiencing Worsened Pain,lower,Reported,4.0,0.5,Reported,0.15,10,10,50.0,0.2,10,10,50.0
+Marshall Gowland Manor,2023–2024,ulcer,Worsened Pressure Ulcer,lower,Reported,-1.5,-1.5,Reported,-1.5,10,10,100.0,-1.2,10,10,100.0
+Marshall Gowland Manor,2023–2024,mood,Worsened Depressive Mood,lower,Reported,-0.8,0.1,Reported,-1.3,10,10,60.0,-5.45,10,10,70.0
+Marshall Gowland Manor,2023–2024,decline,Worsened Physical Functioning,lower,Reported,-0.1,6.5,Reported,2.5,10,10,40.0,8.6,10,10,20.0
+Marshall Gowland Manor,2023–2024,improve,Improved Physical Functioning,higher,Reported,1.6,-11.8,Reported,-17.7,10,10,0.0,-9.3,10,10,30.0
+Marshall Gowland Manor,2023–2024,restraint,Restraint Use,lower,Reported,-1.2,1.6,Reported,2.35,10,10,10.0,1.75,10,10,20.0
+Marshall Gowland Manor,2023–2024,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,-12.0,-0.6,Reported,-6.7,10,10,80.0,0.9,10,10,50.0
+Marshall Gowland Manor,2024–2025,falls,Falls in the Last 30 Days,lower,Reported,-0.3,3.1,Reported,1.65,10,10,40.0,2.75,10,10,20.0
+Marshall Gowland Manor,2024–2025,pain,Experiencing Pain,lower,Reported,1.2,-1.4,Reported,-1.3,10,10,60.0,1.75,10,10,40.0
+Marshall Gowland Manor,2024–2025,worse_pain,Experiencing Worsened Pain,lower,Reported,-2.3,-1.6,Reported,-0.85,10,10,60.0,-0.8,10,10,60.0
+Marshall Gowland Manor,2024–2025,ulcer,Worsened Pressure Ulcer,lower,Reported,1.9,0.5,Reported,0.75,10,10,40.0,0.05,10,10,50.0
+Marshall Gowland Manor,2024–2025,mood,Worsened Depressive Mood,lower,Reported,-6.6,-5.5,Reported,-7.15,10,10,70.0,-9.45,10,10,70.0
+Marshall Gowland Manor,2024–2025,decline,Worsened Physical Functioning,lower,Reported,0.6,7.0,Reported,4.35,10,10,20.0,9.8,10,10,10.0
+Marshall Gowland Manor,2024–2025,improve,Improved Physical Functioning,higher,Reported,2.3,-9.5,Reported,-13.05,10,10,10.0,-2.6,10,10,40.0
+Marshall Gowland Manor,2024–2025,restraint,Restraint Use,lower,Reported,-0.5,1.5,Reported,2.35,10,10,0.0,1.35,10,10,20.0
+Marshall Gowland Manor,2024–2025,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,-6.6,-6.4,Reported,-7.2,10,10,90.0,-1.3,10,10,50.0
+North Lambton Lodge,2020–2021,falls,Falls in the Last 30 Days,lower,Reported,,-4.4,Reported,-4.4,10,10,70.0,-6.6,9,10,88.9
+North Lambton Lodge,2020–2021,pain,Experiencing Pain,lower,Reported,,-1.5,Reported,1.2,10,10,40.0,-9.7,9,10,77.8
+North Lambton Lodge,2020–2021,worse_pain,Experiencing Worsened Pain,lower,Reported,,-5.9,Reported,-10.05,10,10,100.0,-10.4,9,10,100.0
+North Lambton Lodge,2020–2021,ulcer,Worsened Pressure Ulcer,lower,Reported,,-0.7,Reported,-0.3,10,10,60.0,-0.4,9,10,66.7
+North Lambton Lodge,2020–2021,mood,Worsened Depressive Mood,lower,Reported,,-11.3,Reported,-18.1,10,10,90.0,-19.5,9,10,88.9
+North Lambton Lodge,2020–2021,decline,Worsened Physical Functioning,lower,Reported,,-7.6,Reported,-7.05,10,10,100.0,-8.4,9,10,77.8
+North Lambton Lodge,2020–2021,improve,Improved Physical Functioning,higher,Reported,,2.1,Reported,3.6,10,10,60.0,-5.1,9,10,33.3
+North Lambton Lodge,2020–2021,restraint,Restraint Use,lower,Reported,,0.3,Reported,2.2,10,10,30.0,-3.3,9,10,55.6
+North Lambton Lodge,2020–2021,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,,-15.6,Reported,-8.9,10,10,80.0,-14.2,9,10,100.0
+North Lambton Lodge,2021–2022,falls,Falls in the Last 30 Days,lower,Reported,-2.1,-6.0,Reported,-8.2,10,10,90.0,-7.0,9,10,100.0
+North Lambton Lodge,2021–2022,pain,Experiencing Pain,lower,Reported,0.3,-0.9,Reported,-2.05,10,10,60.0,-6.6,9,10,77.8
+North Lambton Lodge,2021–2022,worse_pain,Experiencing Worsened Pain,lower,Reported,2.9,-2.5,Reported,-8.5,10,10,80.0,-7.9,9,10,66.7
+North Lambton Lodge,2021–2022,ulcer,Worsened Pressure Ulcer,lower,Reported,0.1,-0.5,Reported,-0.05,10,10,50.0,-1.1,9,10,55.6
+North Lambton Lodge,2021–2022,mood,Worsened Depressive Mood,lower,Reported,6.7,-3.9,Reported,-6.15,10,10,100.0,-10.9,9,10,88.9
+North Lambton Lodge,2021–2022,decline,Worsened Physical Functioning,lower,Reported,-3.5,-10.5,Reported,-13.1,10,10,100.0,-17.1,9,10,88.9
+North Lambton Lodge,2021–2022,improve,Improved Physical Functioning,higher,Reported,3.9,5.6,Reported,1.1,10,10,60.0,-0.9,9,10,44.4
+North Lambton Lodge,2021–2022,restraint,Restraint Use,lower,Reported,2.4,3.0,Reported,4.05,10,10,20.0,-0.4,9,10,66.7
+North Lambton Lodge,2021–2022,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,3.3,-14.1,Reported,-8.8,10,10,70.0,-17.9,9,10,100.0
+North Lambton Lodge,2022–2023,falls,Falls in the Last 30 Days,lower,Reported,-1.6,-7.9,Reported,-9.1,10,10,100.0,-9.7,9,10,100.0
+North Lambton Lodge,2022–2023,pain,Experiencing Pain,lower,Reported,-1.4,-2.0,Reported,-1.15,10,10,70.0,-3.7,9,10,88.9
+North Lambton Lodge,2022–2023,worse_pain,Experiencing Worsened Pain,lower,Reported,-3.6,-5.8,Reported,-6.7,10,10,100.0,-12.1,9,10,100.0
+North Lambton Lodge,2022–2023,ulcer,Worsened Pressure Ulcer,lower,Reported,-1.0,-1.5,Reported,-0.85,10,10,100.0,-1.9,9,10,77.8
+North Lambton Lodge,2022–2023,mood,Worsened Depressive Mood,lower,Reported,-8.8,-12.2,Reported,-17.45,10,10,90.0,-22.9,9,10,100.0
+North Lambton Lodge,2022–2023,decline,Worsened Physical Functioning,lower,Reported,1.4,-8.9,Reported,-10.65,10,10,100.0,-12.1,9,10,88.9
+North Lambton Lodge,2022–2023,improve,Improved Physical Functioning,higher,Reported,-0.4,5.7,Reported,3.75,10,10,90.0,-2.4,9,10,33.3
+North Lambton Lodge,2022–2023,restraint,Restraint Use,lower,Reported,-3.7,-0.3,Reported,0.95,10,10,40.0,-12.0,9,10,66.7
+North Lambton Lodge,2022–2023,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,-5.9,-20.1,Reported,-18.2,10,10,100.0,-19.3,9,10,100.0
+North Lambton Lodge,2023–2024,falls,Falls in the Last 30 Days,lower,Reported,2.7,-5.3,Reported,-5.25,10,10,80.0,-8.15,10,10,80.0
+North Lambton Lodge,2023–2024,pain,Experiencing Pain,lower,Reported,0.4,-1.8,Reported,-0.85,10,10,60.0,-4.65,10,10,80.0
+North Lambton Lodge,2023–2024,worse_pain,Experiencing Worsened Pain,lower,Reported,2.3,-3.9,Reported,-9.2,10,10,90.0,-11.55,10,10,100.0
+North Lambton Lodge,2023–2024,ulcer,Worsened Pressure Ulcer,lower,Reported,0.0,-1.4,Reported,-1.5,10,10,80.0,-2.25,10,10,100.0
+North Lambton Lodge,2023–2024,mood,Worsened Depressive Mood,lower,Reported,-0.8,-13.0,Reported,-18.5,10,10,100.0,-24.6,10,10,100.0
+North Lambton Lodge,2023–2024,decline,Worsened Physical Functioning,lower,Reported,-0.5,-9.3,Reported,-12.9,10,10,100.0,-11.9,10,10,90.0
+North Lambton Lodge,2023–2024,improve,Improved Physical Functioning,higher,Reported,-3.0,3.1,Reported,-0.4,10,10,50.0,-6.75,10,10,20.0
+North Lambton Lodge,2023–2024,restraint,Restraint Use,lower,Reported,-0.9,-0.9,Reported,-0.35,10,10,50.0,-11.4,10,10,70.0
+North Lambton Lodge,2023–2024,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,4.1,-15.3,Reported,-11.2,9,10,88.9,-18.1,10,10,100.0
+North Lambton Lodge,2024–2025,falls,Falls in the Last 30 Days,lower,Reported,-2.1,-7.0,Reported,-5.65,10,10,90.0,-7.7,10,10,90.0
+North Lambton Lodge,2024–2025,pain,Experiencing Pain,lower,Reported,-1.0,-2.8,Reported,-2.35,10,10,60.0,-4.45,10,10,90.0
+North Lambton Lodge,2024–2025,worse_pain,Experiencing Worsened Pain,lower,Reported,-3.3,-7.0,Reported,-7.15,10,10,90.0,-7.95,10,10,100.0
+North Lambton Lodge,2024–2025,ulcer,Worsened Pressure Ulcer,lower,Reported,-0.3,-1.6,Reported,-1.45,10,10,100.0,-2.75,10,10,90.0
+North Lambton Lodge,2024–2025,mood,Worsened Depressive Mood,lower,Reported,-1.9,-13.9,Reported,-22.5,10,10,100.0,-15.4,10,10,90.0
+North Lambton Lodge,2024–2025,decline,Worsened Physical Functioning,lower,Reported,1.5,-7.9,Reported,-12.8,10,10,100.0,-7.5,10,10,80.0
+North Lambton Lodge,2024–2025,improve,Improved Physical Functioning,higher,Reported,-0.8,2.3,Reported,2.1,10,10,70.0,-5.7,10,10,40.0
+North Lambton Lodge,2024–2025,restraint,Restraint Use,lower,Reported,-0.2,-0.7,Reported,-0.95,10,10,60.0,-1.25,10,10,60.0
+North Lambton Lodge,2024–2025,antipsychotics,Potentially Inappropriate Use of Antipsychotics,lower,Reported,8.6,-5.9,Reported,-4.5,9,10,77.8,-7.75,10,10,100.0

@@ -1,0 +1,8 @@
+# Full source downloads and internal reference tables stay on this machine.
+data/raw/
+data/internal/
+**/indicator-library-all-indicator-data*.csv
+**/Lambton_LTC_rates*.csv
+__pycache__/
+*.part
+!dashboard/index.html

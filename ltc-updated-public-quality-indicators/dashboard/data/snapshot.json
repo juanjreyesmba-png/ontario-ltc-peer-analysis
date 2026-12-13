@@ -1,0 +1,139 @@
+{
+  "source": "https://www.cihi.ca/en/access-data-and-reports/indicator-library/download-indicator-data",
+  "url": "https://www.cihi.ca/sites/default/files/document/indicator-library-all-indicator-data-en.csv",
+  "accessed": "2026-12-13",
+  "source_sha256": "94b0e5c88ca7d20080949cb9c8c97e18d42d2a8bf0ba782cd4bc93dbd300b757",
+  "source_bytes": 692025501,
+  "source_records": 1848881,
+  "selected_records": 26794,
+  "result_statuses": {
+    "Reported": 26426,
+    "Suppressed": 368
+  },
+  "years": [
+    "2020–2021",
+    "2021–2022",
+    "2022–2023",
+    "2023–2024",
+    "2024–2025"
+  ],
+  "profiles": "2024–2025",
+  "homes": [
+    "Lambton Meadowview Villa",
+    "Marshall Gowland Manor",
+    "North Lambton Lodge"
+  ],
+  "groups": {
+    "Lambton Meadowview Villa": {
+      "peer": {
+        "peers": [
+          "Carveth Care Centre",
+          "Lanark Lodge",
+          "County of Huron — Huronview Home for the Aged",
+          "Region of Durham — Lakeview Manor",
+          "County of Grey — Rockwood Terrace",
+          "Grandview Lodge",
+          "Au Château",
+          "Dufferin Oaks Home for the Aged",
+          "The Pines Long Term Care Residence",
+          "Jarlette Health Services — Temiskaming Lodge"
+        ],
+        "eligible": 27,
+        "relaxed": false,
+        "characteristics": 5
+      },
+      "municipal": {
+        "peers": [
+          "County of Huron — Huronview Home for the Aged",
+          "Lanark Lodge",
+          "Region of Durham — Lakeview Manor",
+          "County of Grey — Rockwood Terrace",
+          "Grandview Lodge",
+          "Au Château",
+          "Dufferin Oaks Home for the Aged",
+          "The Pines Long Term Care Residence",
+          "County of Hastings — Hastings Centennial Manor",
+          "The John M. Parrott Centre"
+        ],
+        "eligible": 15,
+        "relaxed": false,
+        "characteristics": 5
+      }
+    },
+    "Marshall Gowland Manor": {
+      "peer": {
+        "peers": [
+          "Sienna Senior Living Inc. — Woodhall Park Community",
+          "Maplewood Nursing Home Limited — Maple Manor Nursing Home",
+          "Extendicare — Arbour Heights",
+          "County of Hastings — Hastings Manor",
+          "Extendicare — Stoneridge Manor",
+          "Spencer House",
+          "Schlegel Villages — The Village of Riverside Glen",
+          "Hillcrest Village Care Centre",
+          "Jarlette Health Services — Elizabeth Centre",
+          "Fairhaven"
+        ],
+        "eligible": 346,
+        "relaxed": false,
+        "characteristics": 5
+      },
+      "municipal": {
+        "peers": [
+          "County of Hastings — Hastings Manor",
+          "Fairhaven",
+          "The District of Kenora Home for the Aged — Pinecrest Home",
+          "Reg. Municipality of Peel — Malton Village Long Term Care Centre",
+          "Region of Durham — Hillsdale Terraces",
+          "Region of Durham — Hillsdale Estates",
+          "Cassellholme",
+          "Reg. Municipality of Peel — Peel Manor",
+          "Regional Municipality of Halton — Allendale",
+          "Regional Municipality of Niagara — Douglas H. Rapelje Lodge"
+        ],
+        "eligible": 62,
+        "relaxed": false,
+        "characteristics": 5
+      }
+    },
+    "North Lambton Lodge": {
+      "peer": {
+        "peers": [
+          "Royal Terrace",
+          "Omni Quality Living — Burnbrae Gardens Long Term Care Residence",
+          "Hilltop Manor",
+          "Jarlette Health Services — Southampton Care Centre",
+          "Golden Dawn Senior Citizen Home",
+          "Southbridge Care Homes Inc. — Errinrung Nursing Home",
+          "Broadview Nursing Centre",
+          "Watford Quality Care Centre",
+          "Dundas Manor Nursing Home",
+          "Valley Manor Inc."
+        ],
+        "eligible": 90,
+        "relaxed": false,
+        "characteristics": 5
+      },
+      "municipal": {
+        "peers": [
+          "Haliburton Highlands Health Services — Minden",
+          "Manitoulin Centennial Manor",
+          "Maple View Lodge",
+          "Teck Pioneer Residence",
+          "County of Grey — Grey Gables",
+          "The District of Kenora Home for the Aged — Northwood Lodge",
+          "County of Huron — Huronlea Home for the Aged",
+          "Haliburton Highlands Health Services — Haliburton",
+          "Foyer des Pionniers",
+          "Fairvern"
+        ],
+        "eligible": 13,
+        "relaxed": false,
+        "characteristics": 5
+      }
+    }
+  },
+  "comparisons": 135,
+  "comparisons_sha256": "0a91aa1eaddc84c8689456c8a9b369aa9572c505c540f089ba106c094bbaef0c",
+  "roster_lf_sha256": "2743707e875a95d7d7dab4c7587fa1b7507a0ec4252c4aa51ff92dd4a27f78ea"
+}

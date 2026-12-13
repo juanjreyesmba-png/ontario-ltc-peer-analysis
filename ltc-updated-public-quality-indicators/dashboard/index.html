@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c625d">
+  <title>LTC updated public quality indicators</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to dashboard</a>
+  <header>
+    <div class="wrap bar">
+      <a href="./" class="brand"><img src="mark.svg" alt="" width="37" height="37">Lambton LTC</a>
+      <nav aria-label="Dashboard">
+        <button data-tab="overview" aria-current="page">Overview</button>
+        <button data-tab="table">Data table</button>
+        <button data-tab="groups">Peer groups</button>
+      </nav>
+      <div class="utilities">
+        <button id="about" aria-label="About the data" title="About the data"><span data-icon="info"></span><span class="wide">About the data</span></button>
+        <button class="primary" id="download" disabled><span data-icon="download"></span>Export CSV</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div id="loading" role="status">Loading comparisons…</div>
+    <div id="dashboard" hidden>
+      <div class="intro">
+        <div><h1>Public quality indicators</h1>
+          <p id="subtitle">Risk-adjusted comparisons for the County of Lambton’s long-term care homes.</p>
+        </div>
+        <div class="controls">
+          <label id="benchLabel">Benchmark
+            <select id="benchmark">
+              <option value="peer">Matched peer median</option>
+              <option value="municipal">Municipal peer median</option>
+              <option value="ontario">Ontario rate</option>
+            </select>
+          </label>
+          <label id="yearLabel">Fiscal year<select id="year"></select></label>
+        </div>
+      </div>
+      <section id="overview" aria-label="Overview">
+        <div id="homes" role="group" aria-label="Choose the home to explore"></div>
+        <div class="panels">
+          <section class="panel trend" aria-label="Trends">
+            <div class="panelTop">
+              <h2>Trend comparison</h2>
+              <button id="expand" class="icon" title="Expand chart" aria-label="Expand chart"><span data-icon="expand"></span></button>
+            </div>
+            <div id="measureRow">
+              <div class="measureBox">
+                <span id="measureText" aria-hidden="true"></span>
+                <select id="measure" aria-label="Trend indicator"></select>
+              </div>
+              <span id="better"></span>
+            </div>
+            <div id="visual"></div>
+          </section>
+          <section class="panel details" aria-label="Selected home indicators">
+            <div id="detailTop"></div>
+            <div class="switcher" role="group" aria-label="Chart and indicator values">
+              <button data-mode="gap" aria-pressed="true">Benchmark gap</button>
+              <button data-mode="change" aria-pressed="false">Annual change</button>
+            </div>
+            <div id="gaps"></div>
+            <div class="key"><span class="good">More favourable</span><span class="bad">Less favourable</span><span class="even">Equal</span></div>
+          </section>
+        </div>
+        <p id="note"></p>
+      </section>
+      <section class="panel" id="table" aria-label="Comparison data" hidden></section>
+      <section id="groups" aria-label="Peer groups" hidden></section>
+      <div id="live" class="sr" aria-live="polite"></div>
+      <footer><span>Derived from the <a href="https://www.cihi.ca/en/access-data-and-reports/indicator-library/download-indicator-data" target="_blank" rel="noopener noreferrer">CIHI Indicator Library</a></span><span id="periods"></span></footer>
+    </div>
+    <noscript>Enable JavaScript to view this report or open <a href="data/comparisons.csv">the comparison CSV</a>.</noscript>
+  </main>
+  <dialog id="modal" aria-labelledby="dialogHeading">
+    <div class="dialogTop"><h2 id="dialogHeading"></h2><button class="icon" id="close" aria-label="Close" autofocus><span data-icon="close"></span></button></div>
+    <div id="dialogBody"></div>
+  </dialog>
+</body>
+</html>
