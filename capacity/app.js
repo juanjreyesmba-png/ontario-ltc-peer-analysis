@@ -70,18 +70,11 @@ function select(id){
  }
  const prev=historyRows.find(item=>item.date<r.date);
  $('change').textContent=prev?((r.entries>prev.entries?'+':'')+(r.entries-prev.entries)+' entries from '+date(prev.date)+' to '+date(r.date)+'.'):'No earlier observation for this selection.';
- $('add').value=0;model();
  const params=new URLSearchParams({scope:all?'all':'county',home:id,sort:$('sort').value});
  if($('place').value)params.set('place',$('place').value);
  if($('period').value)params.set('date',$('period').value);
  history.replaceState(null,'','?'+params);
 }
-function model(){
- const r=visible.find(item=>item.id===selected), extra=+$('add').value;
- $('extra').textContent='+'+extra;
- $('model').textContent=date(r.date)+' · '+r.entries+' entries ÷ '+(r.licensed_beds+extra)+' beds = '+(r.entries/(r.licensed_beds+extra)).toFixed(2)+' per bed';
-}
-$('add').oninput=model;
 $('all').onclick=()=>{all=true;render('','')};
 $('county').onclick=()=>{all=false;render('','')};
 $('reset').onclick=()=>{all=false;selected=null;$('sort').value='ratio';render('','')};

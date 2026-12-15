@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Capacity &amp; Waitlists · LTC Insights</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="data.js"></script><script defer src="app.js"></script>
+<link rel="stylesheet" href="style.css?v=history">
+<script defer src="data.js"></script><script defer src="app.js?v=history"></script>
 </head>
 <body>
 <header><nav><a href="../">← LTC Insights</a><a href="../inspections/">Inspections</a><a href="../quality-indicators/">Quality indicators</a><a href="../cmi/">CMI</a><b>County of Lambton</b></nav></header>
@@ -25,7 +25,7 @@
 </div>
 <section>
 <div class="row"><h2>Home comparison</h2><label>Sort by<select id="sort"><option value="ratio">Entries per bed</option><option value="entries">Waitlist entries</option><option value="licensed_beds">Licensed beds</option><option value="name">Home name</option></select></label></div>
-<p class="hint">Select a home to see its history and model additional beds. Orange bars show County-operated homes.</p>
+<p class="hint">Select a home to see its history. Orange bars show County-operated homes.</p>
 <table><thead><tr><th>Home</th><th>As of</th><th>Beds</th><th>Waitlist</th><th>Entries per bed</th></tr></thead><tbody id="rows"></tbody></table>
 <p class="note">People can apply to up to five homes. List length does not tell you how long someone will wait. Licensed beds include occupied beds.</p>
 </section>
@@ -33,8 +33,6 @@
 <div class="row"><h2 id="focus"></h2><a id="profile" target="_blank" rel="noopener">Ministry profile ↗</a></div>
 <div class="detail">
 <div><h3>Recorded observations</h3><div id="history"></div><p class="hint" id="change"></p></div>
-<div class="scenario"><h3>What if capacity increased?</h3><label>Additional licensed beds <output id="extra"></output><input type="range" min="0" max="100" step="1" value="0" id="add"></label>
-<div id="model" aria-live="polite"></div><small>Illustration only. The selected waitlist stays fixed. This does not predict admissions or wait times.</small></div>
 </div>
 </section>
 <details><summary>Sources, coverage and downloads</summary>
