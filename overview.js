@@ -50,6 +50,17 @@ async function start(){
        link.textContent=series[latest].homes[code].values[0].toFixed(4)+' →';
        cell.append(link);
      }else cell.textContent='Unavailable';
+     const access=tr.insertCell();
+     access.dataset.label='Waitlist / beds';
+     const obs=typeof capacityRecords==='undefined'?null:capacityRecords.find(r=>r.id===home.id);
+     if(obs){
+       const a=document.createElement('a'), stamp=document.createElement('small');
+       a.className='demand';
+       a.href='capacity/?home='+home.id;
+       a.textContent=obs.entries+' / '+obs.licensed_beds+' →';
+       stamp.textContent=date(obs.date);
+       access.append(a,stamp);
+     }else access.textContent='Unavailable';
      get('rows').append(tr);
    }
    get('note').textContent='The bars count indicators that meet or outperform each home’s matched peer median. Select a result to see the comparison.';
