@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capacity &amp; Waitlists · LTC Insights</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><nav><a href="../">← LTC Insights</a><a href="../inspections/">Inspections</a><a href="../quality-indicators/">Quality indicators</a><a href="../cmi/">CMI</a><b>County of Lambton</b></nav></header>
+<main>
+<div class="row title"><div><h1>Capacity &amp; Waitlists</h1><p>Compare licensed beds and waiting lists across Sarnia–Lambton.</p></div>
+<div class="row"><button onclick="print()">Print</button><button class="primary" id="export">Export view ↓</button></div></div>
+<div class="filters">
+<div class="switch" role="group" aria-label="Home operator"><button id="county">County-operated</button><button id="all">All 10 homes</button></div>
+<label>Community<select id="place"></select></label>
+<label>Reporting date<select id="period"></select></label>
+<button id="reset">Reset</button>
+</div>
+<div id="summary" aria-live="polite"></div>
+<div class="stats">
+<div>Licensed beds<strong id="beds"></strong><small id="scope"></small></div>
+<div>Waitlist entries<strong id="entries"></strong><small>Applicants may appear on multiple lists</small></div>
+<div>Entries per bed<strong id="ratio"></strong><small>Entries divided by licensed beds</small></div>
+</div>
+<section>
+<div class="row"><h2>Home comparison</h2><label>Sort by<select id="sort"><option value="ratio">Entries per bed</option><option value="entries">Waitlist entries</option><option value="licensed_beds">Licensed beds</option><option value="name">Home name</option></select></label></div>
+<p class="hint">Select a home to see its history and model additional beds. Orange bars show County-operated homes.</p>
+<table><thead><tr><th>Home</th><th>As of</th><th>Beds</th><th>Waitlist</th><th>Entries per bed</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="note">People can apply to up to five homes. List length does not tell you how long someone will wait. Licensed beds include occupied beds.</p>
+</section>
+<section>
+<div class="row"><h2 id="focus"></h2><a id="profile" target="_blank" rel="noopener">Ministry profile ↗</a></div>
+<div class="detail">
+<div><h3>Recorded observations</h3><div id="history"></div><p class="hint" id="change"></p></div>
+<div class="scenario"><h3>What if capacity increased?</h3><label>Additional licensed beds <output id="extra"></output><input type="range" min="0" max="100" step="1" value="0" id="add"></label>
+<div id="model" aria-live="polite"></div><small>Illustration only. The selected waitlist stays fixed. This does not predict admissions or wait times.</small></div>
+</div>
+</section>
+<details><summary>Sources, coverage and downloads</summary>
+<p>Ontario’s Ministry of Long-Term Care publishes licensed capacity and waitlist counts on each home’s profile. Observations come from dated English and French versions checked December 15, 2026. Live profiles can change.</p>
+<p>“Latest per home” uses the most recent observation collected for each facility. Pick a date for a same-day comparison. Missing homes are excluded, never counted as zero. A group ratio uses total entries divided by total beds. A home’s history shows all its recorded dates.</p>
+<p>The <a href="https://www.eriestclairhealthline.ca/listservices.aspx?id=10665&amp;region=SarniaLambton">regional directory</a> lists ten local homes. The County operates three. See <a href="https://www.ontariohealthathome.ca/region/erie-st-clair/esc-waitlists/">Ontario Health atHome</a> for placement information.</p>
+<a href="observations.csv" download>Download all dated observations (CSV) ↓</a></details>
+</main><footer>LTC Insights · Independent public data demo · Ontario Ministry of Long-Term Care</footer>
+</body></html>

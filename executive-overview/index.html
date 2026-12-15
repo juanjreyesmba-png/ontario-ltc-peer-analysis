@@ -57,16 +57,23 @@ th,td{padding:15px 16px}thead th{padding:12px 16px}.bar{gap:4%}
 }
 @media(min-width:761px) and (max-width:1040px){.art{display:none}.card h2{font-size:17px}.card p{min-height:36px}.track{display:none}td,thead th,tbody th{padding:12px 8px;font-size:12px}.building{display:none}nav{gap:14px}}
 @media(max-width:760px){td:last-child{grid-column:auto}nav{justify-content:space-between;gap:3px;font-size:clamp(11px,3.2vw,13px)}}
-.card:last-child{--accent:#6844ad;--pale:#eee7ff}.cmi{color:#6844ad;font-variant-numeric:tabular-nums}
+.card:nth-child(3){--accent:#6844ad;--pale:#eee7ff}.cmi{color:#6844ad;font-variant-numeric:tabular-nums}
+
+.card:nth-child(4){--accent:#a14a10;--pale:#fff0d8}.demand{color:#974714}
+@media(min-width:761px){.cards{grid-template-columns:repeat(2,1fr)}.card{padding:20px 25px}.art{display:block;width:30%;max-height:155px;bottom:7%}.value{margin:14px 0}.card p{min-height:0}.bar{gap:3%}nav{gap:22px}}
+@media(min-width:761px) and (max-width:1040px){.art{width:26%}.card{padding:16px}.bar{gap:2%}nav{gap:12px}td,thead th,tbody th{padding:12px 6px}.org span{display:none}}
+@media(max-width:760px){td:last-child{grid-column:auto}nav{font-size:clamp(10px,3vw,13px)}}
+.demand,.demand+small{white-space:nowrap}
+@media(min-width:761px) and (max-width:1150px){td,thead th,tbody th{padding:14px 7px;font-size:12px}.track{width:58px}.meter{gap:5px}.building{display:none}}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="./"><svg width="35" height="35" viewBox="0 0 36 36" fill="#63dfc6"><path d="M2 15 18 2l16 13v5L18 8 2 20z"/><rect x="6" y="21" width="6" height="11" rx="1"/><rect x="15" y="14" width="6" height="18" rx="1" fill="white"/><rect x="24" y="19" width="6" height="13" rx="1"/></svg><div>LTC <span>Insights</span></div></a>
-<nav><a href="./" aria-current="page">Overview</a><a href="inspections/">Inspections</a><a href="quality-indicators/">Quality indicators</a><a href="cmi/">CMI</a></nav>
+<nav><a href="./" aria-current="page">Overview</a><a href="inspections/">Inspections</a><a href="quality-indicators/">Quality indicators</a><a href="cmi/">CMI</a><a href="capacity/">Capacity</a></nav>
 <div class="org"><span>County of Lambton</span><i>CL</i></div></div></header>
 <main>
-<div class="title"><div><h1>Executive overview</h1><p>Inspections, quality outcomes and resident acuity across three long-term care homes.</p></div>
+<div class="title"><div><h1>Executive overview</h1><p>Inspections, quality, resident acuity and access across Lambton’s long-term care homes.</p></div>
 <button onclick="print()" aria-label="Print overview"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8V3h12v5M6 18H2V8h20v10h-4M6 14h12v8H6zM17 11h2"/></svg><span>Print overview</span></button></div>
 <div class="cards">
 <a class="card" href="inspections/"><h2>Inspection Explorer</h2><p>Ontario Ministry of Long-Term Care</p>
@@ -99,12 +106,25 @@ th,td{padding:15px 16px}thead th{padding:12px 16px}.bar{gap:4%}
 <circle cx="85" cy="80" r="55" fill="none" stroke="#7046ba" stroke-width="24" stroke-dasharray="124 240" transform="rotate(-90 85 80)"/>
 <circle cx="85" cy="80" r="55" fill="none" stroke="#9873d9" stroke-width="24" stroke-dasharray="89 280" transform="rotate(46 85 80)"/>
 <circle cx="85" cy="67" r="13" fill="#6844ad"/><path d="M60 104a25 21 0 0 1 50 0" fill="#6844ad"/>
-</svg></a></div>
+</svg></a>
+<a class="card" href="capacity/"><h2>Capacity &amp; Waitlists</h2><p>County homes and regional comparisons</p>
+<div class="value"><b id="accessCount">10</b><div>Lambton homes<small>3 County-operated</small></div></div>
+<div class="link">Explore demand &nbsp; →</div>
+<svg class="art" viewBox="0 0 190 160" aria-hidden="true">
+<ellipse cx="94" cy="142" rx="89" ry="9" fill="#f6dcb9"/>
+<rect x="21" y="68" width="144" height="73" rx="5" fill="#edab59"/>
+<rect x="56" y="21" width="76" height="120" rx="6" fill="#fff" stroke="#ecad64" stroke-width="3"/>
+<path d="M48 24h92" stroke="#bc601c" stroke-width="10" stroke-linecap="round"/>
+<path d="M94 39v27M81 52h26" stroke="#d47824" stroke-width="9"/>
+<path d="M34 84h10m-10 19h10m99-19h10m-10 19h10M73 84h13m15 0h13" stroke="#fff6e6" stroke-width="9"/>
+<path d="M73 84h13m15 0h13" stroke="#f5b666" stroke-width="9"/>
+<path d="M79 141v-32h30v32" fill="#b45b19"/><circle cx="147" cy="114" r="29" fill="#fff" stroke="#c76923" stroke-width="6"/>
+<path d="M147 97v18l12 6" fill="none" stroke="#974714" stroke-width="5" stroke-linecap="round"/></svg></a></div>
 <section><div class="head"><h2>Care home summary</h2><button onclick="document.querySelector('dialog').showModal()">ⓘ &nbsp; About the data</button></div>
-<table><thead><tr><th>Care home</th><th>Reports</th><th>Latest inspection</th><th>At or better than peers <span id="fy"></span></th><th id="cmiYear">Home CMI · 2024–25</th></tr></thead><tbody id="rows"></tbody></table>
+<table><thead><tr><th>Care home</th><th>Reports</th><th>Latest inspection</th><th>At or better than peers <span id="fy"></span></th><th id="cmiYear">Home CMI · 2024–25</th><th>Waitlist / beds</th></tr></thead><tbody id="rows"></tbody></table>
 <div class="foot" id="note" role="status">Loading home comparisons…</div></section>
 </main>
 <footer><span>LTC Insights &nbsp; · &nbsp; Independent public data demo</span><span id="dates"></span></footer>
-<dialog aria-label="About the data"><h2>About the data</h2><p>Report counts include every indexed Ministry inspection report for each home, including reports without findings. Select a count to see the full list or a date to open the latest record.</p><p>Home CMI describes assessed care needs. A higher index indicates greater resource needs. It is separate from the funded index and the quality comparisons.</p><p>Each quality indicator is compared with the median of that home’s matched Ontario peers for the fiscal year shown. Higher is favourable for improved physical functioning. Lower is favourable for the other eight measures. Ties count and missing comparisons are excluded.</p><p>The count gives each measure equal weight. It does not establish statistical significance or rank the homes. Inspection and quality data cover different periods.</p><p><a href="quality-indicators/?view=groups">Review matched peer groups →</a></p><form method="dialog"><button>Close</button></form></dialog>
-<script src="cmi/data.js"></script><script src="overview.js?v=cmi1"></script>
+<dialog aria-label="About the data"><h2>About the data</h2><p>Report counts include every indexed Ministry inspection report for each home, including reports without findings. Select a count to see the full list or a date to open the latest record.</p><p>Waitlist entries and licensed beds are shown for each home on its listed date. Applicants can join several lists. Licensed beds include occupied beds.</p><p>Home CMI describes assessed care needs. A higher index indicates greater resource needs. It is separate from the funded index and the quality comparisons.</p><p>Each quality indicator is compared with the median of that home’s matched Ontario peers for the fiscal year shown. Higher is favourable for improved physical functioning. Lower is favourable for the other eight measures. Ties count and missing comparisons are excluded.</p><p>The count gives each measure equal weight. It does not establish statistical significance or rank the homes. Inspection and quality data cover different periods.</p><p><a href="quality-indicators/?view=groups">Review matched peer groups →</a></p><form method="dialog"><button>Close</button></form></dialog>
+<script src="cmi/data.js"></script><script src="capacity/data.js"></script><script src="overview.js?v=capacity1"></script>
 </body></html>
