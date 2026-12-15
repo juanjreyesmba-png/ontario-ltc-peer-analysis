@@ -51,15 +51,22 @@ footer{font-size:12px;padding:0 0 32px}dialog{max-width:min(480px,94vw);color:in
 @media(max-width:760px){.bar{height:auto;flex-wrap:wrap;padding-top:12px}.org span{display:inline}nav{order:3;width:100%;height:48px;gap:20px;font-size:13px}.cards{grid-template-columns:1fr;gap:14px}.title{margin:24px 0 18px}.title button span,.building,thead{display:none}.title button{padding:9px}.title p{font-size:13px}.art{max-width:178px;width:35%;right:0;bottom:3%}.card h2{font-size:19px}.card p{font-size:12px}.value{margin:18px 0}.value b{font-size:32px}section{margin-top:16px}.head,.foot{padding:14px 16px}.head h2{font-size:17px}.head button{font-size:12px;padding:0}table,tbody,td,th{display:block}tr{display:grid;grid-template-columns:1fr 1fr;padding:14px 16px;gap:12px;border-top:1px solid #dae3ec}td,th{border:0;padding:0;font-size:13px}tbody th{grid-column:1/-1;font-size:15px}td:last-child{grid-column:1/-1}td:before{display:block;content:attr(data-label);font-size:11px;color:#53697c;margin-bottom:4px}.meter{gap:7px}.track{width:48px}footer{display:grid;gap:5px}}
 @media(max-width:410px){.org i{display:none}.org{font-size:11px}.brand{font-size:18px}nav{gap:12px;font-size:12px}.art{width:30%}.link{font-size:13px}.value{font-size:12px}}
 @media print{body{background:white;print-color-adjust:exact}button,nav,.org{display:none}.cards,section{break-inside:avoid}}
+@media(min-width:761px){
+.cards{grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:22px 18px}.card p{font-size:12px}.art{width:31%;right:1%;bottom:4%}.value{font-size:13px}.value b{font-size:32px}
+th,td{padding:15px 16px}thead th{padding:12px 16px}.bar{gap:4%}
+}
+@media(min-width:761px) and (max-width:1040px){.art{display:none}.card h2{font-size:17px}.card p{min-height:36px}.track{display:none}td,thead th,tbody th{padding:12px 8px;font-size:12px}.building{display:none}nav{gap:14px}}
+@media(max-width:760px){td:last-child{grid-column:auto}nav{justify-content:space-between;gap:3px;font-size:clamp(11px,3.2vw,13px)}}
+.card:last-child{--accent:#6844ad;--pale:#eee7ff}.cmi{color:#6844ad;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="./"><svg width="35" height="35" viewBox="0 0 36 36" fill="#63dfc6"><path d="M2 15 18 2l16 13v5L18 8 2 20z"/><rect x="6" y="21" width="6" height="11" rx="1"/><rect x="15" y="14" width="6" height="18" rx="1" fill="white"/><rect x="24" y="19" width="6" height="13" rx="1"/></svg><div>LTC <span>Insights</span></div></a>
-<nav><a href="./" aria-current="page">Overview</a><a href="inspections/">Inspections</a><a href="quality-indicators/">Quality indicators</a></nav>
+<nav><a href="./" aria-current="page">Overview</a><a href="inspections/">Inspections</a><a href="quality-indicators/">Quality indicators</a><a href="cmi/">CMI</a></nav>
 <div class="org"><span>County of Lambton</span><i>CL</i></div></div></header>
 <main>
-<div class="title"><div><h1>Executive overview</h1><p>Inspection history and quality outcomes across three long-term care homes.</p></div>
+<div class="title"><div><h1>Executive overview</h1><p>Inspections, quality outcomes and resident acuity across three long-term care homes.</p></div>
 <button onclick="print()" aria-label="Print overview"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8V3h12v5M6 18H2V8h20v10h-4M6 14h12v8H6zM17 11h2"/></svg><span>Print overview</span></button></div>
 <div class="cards">
 <a class="card" href="inspections/"><h2>Inspection Explorer</h2><p>Ontario Ministry of Long-Term Care</p>
@@ -82,12 +89,22 @@ footer{font-size:12px;padding:0 0 32px}dialog{max-width:min(480px,94vw);color:in
 <path d="M42 81L83 54 124 70 166 44" stroke="#0a8173" fill="none" stroke-width="4"/>
 <g fill="white" stroke="#0a8173" stroke-width="4"><circle cx="42" cy="81" r="5"/><circle cx="83" cy="54" r="5"/><circle cx="124" cy="70" r="5"/><circle cx="166" cy="44" r="5"/></g>
 <g fill="#55c7b2"><rect x="42" y="98" width="21" height="30" rx="3"/><rect x="77" y="79" width="21" height="49" rx="3"/><rect x="112" y="89" width="21" height="39" rx="3"/><rect x="147" y="65" width="21" height="63" rx="3"/></g>
-<circle cx="174" cy="130" r="32" fill="#087568"/><path d="M151 131h11l7-15 9 28 7-13h12" stroke="white" stroke-width="4" stroke-linejoin="round" fill="none"/></svg></a></div>
+<circle cx="174" cy="130" r="32" fill="#087568"/><path d="M151 131h11l7-15 9 28 7-13h12" stroke="white" stroke-width="4" stroke-linejoin="round" fill="none"/></svg></a>
+<a class="card" href="cmi/"><h2>Case Mix Index</h2><p>Ontario Ministry of Long-Term Care</p>
+<div class="value"><b id="cmiCount">4</b><div>Annual reports<small id="cmiLatest">Latest FY 2024–25</small></div></div>
+<div class="link">Explore acuity &nbsp; →</div>
+<svg class="art" viewBox="0 0 180 170" aria-hidden="true">
+<ellipse cx="90" cy="143" rx="79" ry="9" fill="#dad0f5"/>
+<circle cx="85" cy="80" r="55" fill="#fff" stroke="#c5b1ed" stroke-width="24"/>
+<circle cx="85" cy="80" r="55" fill="none" stroke="#7046ba" stroke-width="24" stroke-dasharray="124 240" transform="rotate(-90 85 80)"/>
+<circle cx="85" cy="80" r="55" fill="none" stroke="#9873d9" stroke-width="24" stroke-dasharray="89 280" transform="rotate(46 85 80)"/>
+<circle cx="85" cy="67" r="13" fill="#6844ad"/><path d="M60 104a25 21 0 0 1 50 0" fill="#6844ad"/>
+</svg></a></div>
 <section><div class="head"><h2>Care home summary</h2><button onclick="document.querySelector('dialog').showModal()">ⓘ &nbsp; About the data</button></div>
-<table><thead><tr><th>Care home</th><th>Reports</th><th>Latest inspection report</th><th>At or better than peers <span id="fy"></span></th></tr></thead><tbody id="rows"></tbody></table>
+<table><thead><tr><th>Care home</th><th>Reports</th><th>Latest inspection</th><th>At or better than peers <span id="fy"></span></th><th id="cmiYear">Home CMI · 2024–25</th></tr></thead><tbody id="rows"></tbody></table>
 <div class="foot" id="note" role="status">Loading home comparisons…</div></section>
 </main>
 <footer><span>LTC Insights &nbsp; · &nbsp; Independent public data demo</span><span id="dates"></span></footer>
-<dialog aria-label="About the data"><h2>About the data</h2><p>Report counts include every indexed Ministry inspection report for each home, including reports without findings. Select a count to see the full list or a date to open the latest record.</p><p>Each quality indicator is compared with the median of that home’s matched Ontario peers for the fiscal year shown. Higher is favourable for improved physical functioning. Lower is favourable for the other eight measures. Ties count and missing comparisons are excluded.</p><p>The count gives each measure equal weight. It does not establish statistical significance or rank the homes. Inspection and quality data cover different periods.</p><p><a href="quality-indicators/?view=groups">Review matched peer groups →</a></p><form method="dialog"><button>Close</button></form></dialog>
-<script src="overview.js"></script>
+<dialog aria-label="About the data"><h2>About the data</h2><p>Report counts include every indexed Ministry inspection report for each home, including reports without findings. Select a count to see the full list or a date to open the latest record.</p><p>Home CMI describes assessed care needs. A higher index indicates greater resource needs. It is separate from the funded index and the quality comparisons.</p><p>Each quality indicator is compared with the median of that home’s matched Ontario peers for the fiscal year shown. Higher is favourable for improved physical functioning. Lower is favourable for the other eight measures. Ties count and missing comparisons are excluded.</p><p>The count gives each measure equal weight. It does not establish statistical significance or rank the homes. Inspection and quality data cover different periods.</p><p><a href="quality-indicators/?view=groups">Review matched peer groups →</a></p><form method="dialog"><button>Close</button></form></dialog>
+<script src="cmi/data.js"></script><script src="overview.js?v=cmi1"></script>
 </body></html>

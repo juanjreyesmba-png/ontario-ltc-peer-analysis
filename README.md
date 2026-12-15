@@ -83,9 +83,9 @@ Peer comparison is descriptive and does not establish causation. Suppressed and 
 
 ## LTC Insights
 
-[Executive overview](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/) · [Inspection Explorer](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/inspections/) · [Quality Indicators](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/quality-indicators/)
+[Executive overview](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/) · [Inspection Explorer](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/inspections/) · [Quality Indicators](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/quality-indicators/) · [Case Mix Index](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/cmi/)
 
-The [executive overview](executive-overview/) links to both dashboards. It counts indexed inspection reports and compares the latest fiscal year’s indicators with matched peer medians. The [quality project](ltc-updated-public-quality-indicators/) explains how to update comparisons.
+The [executive overview](executive-overview/) links to three dashboards. The [CMI project](executive-overview/cmi/) compares resident acuity and funding adjustments. It counts indexed inspection reports and compares the latest fiscal year’s indicators with matched peer medians. The [quality project](ltc-updated-public-quality-indicators/) explains how to update comparisons.
 
 ## Inspection report demo
 
