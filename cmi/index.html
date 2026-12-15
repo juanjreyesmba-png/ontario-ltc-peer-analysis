@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case Mix Index · LTC Insights</title>
+<style>
+@font-face{font-family:Inter;src:url(../quality-indicators/inter-latin.woff2);font-weight:400 800;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#f4f7fa;color:#142f49;font:14px/1.5 Inter,Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102c45;color:white}main,nav,footer{width:min(1120px,92%);margin:auto}nav,.title,.filters,.buttons,.heading{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav{height:66px;gap:28px}a{color:#6041a3;font-weight:600;text-decoration:none}a:hover{text-decoration:underline}nav a{color:white}nav b{margin-left:auto;color:#84e1d0}
+.title,.heading{justify-content:space-between}h1,h2,p{margin:0}h1{letter-spacing:-1px;font-size:34px}h2{font-size:19px;letter-spacing:-.4px}p,small,footer,.muted{color:#556a7e}small{display:block;font-size:12px}
+.title{margin:28px 0 20px}.buttons{gap:8px}button,select{background:white;border:1px solid #ccd8e3;border-radius:8px;padding:10px 14px;color:inherit;font:600 13px Inter,Arial;cursor:pointer}
+button:hover,select:hover{border-color:#6844ad}.primary{background:#6241a3;color:white}label{font-size:12px;font-weight:600;flex:1}select{display:block;width:100%;margin-top:4px}
+.filters{margin-bottom:18px}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tiles button{text-align:left;padding:20px;font-size:14px;border-radius:13px}
+.tiles button[aria-pressed=true]{background:#f4efff;border-color:#7550bc;box-shadow:0 0 0 1px #7550bc}
+strong{display:block;font-size:31px;letter-spacing:-1px;margin:9px 0 4px;color:#6041a3}small{font-weight:450}
+section,details{border:1px solid #dbe4ec;border-radius:14px;background:white;box-shadow:0 3px 8px #183d5709;padding:22px;margin-top:18px}
+.legend{display:flex;gap:14px;align-items:center;font-size:12px}.legend i{width:10px;height:10px;background:#7150b5;border-radius:2px;display:inline-block;margin-right:5px}.legend span:last-child i{background:#89a6bb}
+#chart{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:18px;text-align:center}
+.slot{display:flex;flex-direction:column;justify-content:end;border:1px solid transparent;border-radius:8px;padding:10px 2px;font-size:13px;background:#f8fafc}
+.slot[aria-pressed=true]{border-color:#c4b1ec;background:#f7f4ff}.slot span{display:block;margin:4px auto;font-weight:500}.bars{display:flex;height:128px;gap:5px;justify-content:center;align-items:end;border-bottom:1px solid #d5ddea;margin:0 6px 8px}
+.bars i{width:26%;max-width:47px;background:#7150b5;border-radius:4px 4px 0 0}.bars i+i{background:#89a6bb}
+.slot b{color:#6540a7}.slot em{color:#526f84;font-style:normal}.empty{justify-content:center;background:repeating-linear-gradient(135deg,#f4f7fa,#f4f7fa 6px,#fafbfc 6px,#fafbfc 12px);color:#54697b}
+#context{margin:10px 0 0;font-size:13px}.scroll{overflow:auto}table{border-collapse:collapse;white-space:nowrap;text-align:right;width:100%;font-size:13px;margin-top:12px}
+th,td{padding:11px 10px;border-top:1px solid #e4eaf0}th{font-weight:550;color:#53697c}th:first-child,td:first-child{text-align:left}tr.current{background:#f4efff}summary{cursor:pointer;font-weight:650}details p{margin:12px 0}footer{padding:20px 0 36px;font-size:12px}
+@media(max-width:790px){nav{gap:14px;font-size:12px}nav b{display:none}h1{font-size:28px}.filters{display:grid;grid-template-columns:1fr 1fr}.filters label:last-child{grid-column:1/-1}select{padding:9px 3px;font-size:12px}.tiles{grid-template-columns:1fr;gap:8px}.tiles button{padding:11px;display:grid;grid-template-columns:1fr auto;align-items:center;font-size:13px}.tiles small{grid-column:1/-1}strong{font-size:20px;margin:0}section,details{padding:14px}.slot{font-size:11px;min-width:0}.bars{gap:3px;margin:0 2px 7px}.bars i{width:40%}#chart{gap:3px}.empty{font-size:10px}.heading{gap:6px}.legend{font-size:11px;gap:8px}}
+@media print{body{background:white;print-color-adjust:exact}.buttons,header{display:none}section{break-inside:avoid}}
+.slot{overflow-wrap:anywhere}.slot .pair{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 9px}.slot .bars{display:flex}.legend span:first-child i{background:#7150b5}
+</style></head>
+<body><header><nav><a href="../">← LTC Insights</a><a href="../inspections/">Inspections</a><a href="../quality-indicators/">Quality indicators</a><b>County of Lambton</b></nav></header>
+<main>
+<div class="title"><div><h1>Case Mix Index</h1><p>Compare resident care needs and funding adjustments across Lambton’s three homes.</p></div>
+<div class="buttons"><button onclick="print()">Print</button><button class="primary" id="download">Export CSV ↓</button></div></div>
+<div class="filters"><label>Funding year<select id="year"></select></label>
+<label>Measure<select id="metric"><option value="0">Home-level CMI</option><option value="1">SR-limited CMI</option><option value="2">Funded CMI</option></select></label>
+<label>Benchmark<select id="bench"><option value="average">Ontario published average</option><option value="ontario">Ontario home median</option><option value="municipal">Municipal home median</option></select></label></div>
+<div id="tiles" class="tiles" aria-label="Select a home"></div>
+<section><div class="heading"><h2 id="focus"></h2><div class="legend"><span><i></i>Selected home</span><span><i></i><span id="comparison"></span></span></div></div>
+<div id="chart"></div><p id="context" aria-live="polite"></p></section>
+<section><div class="heading"><h2>Annual results</h2><a id="source" target="_blank" rel="noopener"></a></div>
+<p id="period"></p>
+<div class="scroll"><table><thead><tr><th>Care home</th><th>Classified beds</th><th>Home CMI</th><th>Special rehab days</th><th>SR-limited CMI</th><th>Funded CMI</th></tr></thead><tbody id="results"></tbody></table></div></section>
+<details><summary>How to read CMI and verify the reports</summary>
+<p><b>Home-level CMI</b> reflects relative resource needs from resident assessments. Higher values indicate greater care needs. CMI does not measure care quality.</p>
+<p><b>SR-limited CMI</b> caps the share of assessed days assigned to special rehabilitation at 5%. <b>Funded CMI</b> applies funding adjustments, including provincial re-indexing and stabilization rules. It is an index, not a dollar amount or staffing ratio.</p>
+<p>The provincial average comes from the report. Each median gives equal weight to every home with a positive value, including the selected home. The municipal comparison uses the same <a href="https://github.com/juanjreyesmba-png/ontario-ltc-cmi-comparison">102-home roster</a> across years. Two zero home-level entries were excluded from the 2024–25 Ontario median. Gaps are in index units.</p>
+<p>Funding years start April 1. Each report uses assessments from two fiscal years earlier. Only complete reports verified for all three homes appear here. No values were estimated for 2022–23, 2025–26 or 2026–27.</p>
+<div id="sources"></div></details>
+</main><footer>Independent public data demo · Ontario Ministry of Long-Term Care CMI reports · Reviewed December 15, 2026</footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

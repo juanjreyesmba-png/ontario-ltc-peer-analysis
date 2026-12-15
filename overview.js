@@ -33,8 +33,23 @@ async function start(){
      const tr=document.createElement('tr');
      tr.innerHTML='<th scope="row"><div class="home"><span class="building"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 21h20M5 21V4h10v17m0-12h5v12M8 8h4m-4 4h4m-4 9v-5h4v5"/></svg></span><div>'+name+'<small>'+home.city+'</small></div></div></th>'+
       '<td data-label="Reports"><a href="inspections/?home='+home.id+'">'+list.length+' reports</a></td>'+
-      '<td data-label="Latest report">'+(list.length?'<a href="inspections/?report='+encodeURIComponent(list[0].id)+'">'+date(list[0].date)+' →</a>':'—')+'</td>'+
+      '<td data-label="Latest inspection">'+(list.length?'<a href="inspections/?report='+encodeURIComponent(list[0].id)+'">'+date(list[0].date)+' →</a>':'—')+'</td>'+
       '<td data-label="At or better than peers · '+short(year)+'"><a class="meter" href="quality-indicators/?home='+index+'&year='+year.slice(0,4)+'"><span class="track"><i style="width:'+(valid.length?good/valid.length*100:0)+'%"></i></span>'+(valid.length?good+' of '+valid.length:'Unavailable')+' →</a></td>';
+     const cell=tr.insertCell();
+     cell.dataset.label='Home CMI';
+     if(typeof series!=='undefined'){
+       const latest=Object.keys(series).at(-1);
+       const label=latest+'–'+String(+latest+1).slice(-2);
+       get('cmiYear').textContent=cell.dataset.label='Home CMI · '+label;
+       get('cmiCount').textContent=Object.keys(series).length;
+       get('cmiLatest').textContent='Latest FY '+label;
+       const code=home.cmiFacilityCode;
+       const link=document.createElement('a');
+       link.className='cmi';
+       link.href='cmi/?home='+code+'&year='+latest;
+       link.textContent=series[latest].homes[code].values[0].toFixed(4)+' →';
+       cell.append(link);
+     }else cell.textContent='Unavailable';
      get('rows').append(tr);
    }
    get('note').textContent='The bars count indicators that meet or outperform each home’s matched peer median. Select a result to see the comparison.';
