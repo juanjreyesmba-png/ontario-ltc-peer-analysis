@@ -81,8 +81,14 @@ For eight indicators, a lower rate is generally preferable. For Improved Physica
 
 Peer comparison is descriptive and does not establish causation. Suppressed and unavailable CIHI values remain missing and are never replaced with zero.
 
+## LTC Insights
+
+[Executive overview](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/) · [Inspection Explorer](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/inspections/) · [Quality Indicators](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/quality-indicators/)
+
+The [executive overview](executive-overview/) links to both dashboards. It counts indexed inspection reports and compares the latest fiscal year’s indicators with matched peer medians. The [quality project](ltc-updated-public-quality-indicators/) explains how to update comparisons.
+
 ## Inspection report demo
 
 Explore Ministry inspection reports for the three County of Lambton homes. Filter by home, year, type or finding and open the official report behind each result.
 
-[Open the demo on GitHub Pages](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/) · [Demo source and refresh instructions](inspection-demo/README.md)
+[Open the demo on GitHub Pages](https://juanjreyesmba-png.github.io/ontario-ltc-peer-analysis/inspections/) · [Demo source and refresh instructions](inspection-demo/README.md)

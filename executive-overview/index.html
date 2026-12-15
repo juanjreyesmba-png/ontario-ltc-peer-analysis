@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Executive overview · LTC Insights</title>
+<script>
+if (['home','year','type','result','q','sort','page','report'].some(k=>new URLSearchParams(location.search).has(k)) || location.hash==='#reports')
+ location.replace('./inspections/'+location.search+location.hash)
+</script>
+<style>
+@font-face{font-family:Inter;src:url(quality-indicators/inter-latin.woff2);font-weight:400 800;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fa;color:#142f49;font:14px/1.5 Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+header{background:#102c45;color:white}main,.bar,footer{width:min(1120px,91%);margin:auto}
+.bar,nav,.brand,.org,.title,.head,footer,.home,.link,.actions,.meter{display:flex;align-items:center}
+.bar{gap:6%;height:74px}.brand{font-size:22px;letter-spacing:-.9px;gap:10px;font-weight:700}.brand span{color:#72e0ca}
+nav{height:100%;gap:30px;color:#c6d4e2;font-size:14px;font-weight:500}
+nav a{height:100%;display:grid;align-items:center;border-bottom:3px solid transparent;padding-top:3px}
+nav a:hover,nav a[aria-current]{border-color:#67dfc6;color:white}
+.org{margin-left:auto;gap:10px;font-size:13px;font-weight:600}.org i{border-radius:50%;background:#254762;color:#acefe2;padding:10px;font:600 13px Inter}
+.title,.head,footer{justify-content:space-between;gap:16px}
+.title{margin:38px 0 25px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,3vw,36px);letter-spacing:-1.4px;line-height:1.25}
+p,small,footer{color:#53697c}p{margin-top:5px}small{font-size:12px;font-weight:450;display:block}
+button{background:white;border:1px solid #d5dfe7;border-radius:8px;padding:9px 14px;display:flex;align-items:center;gap:8px;font-weight:550;font-size:13px}
+button:hover{background:#edf5fa}
+svg{flex:none;vertical-align:middle}.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card,section,dialog{border:1px solid #dbe4ec;border-radius:16px;background:white;box-shadow:0 3px 8px #183d5710;overflow:hidden}
+.card{position:relative;padding:26px 28px;background:linear-gradient(108deg,white 34%,var(--pale));transition:.18s;--accent:#215db3;--pale:#e2efff}
+.card+ .card{--accent:#007767;--pale:#d9f5ed}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+h2{font-size:21px;letter-spacing:-.6px;font-weight:680}
+.card p{font-size:13px;margin-top:2px}
+.value{margin:21px 0;display:flex;gap:10px;align-items:center;font-weight:550;font-size:14px}
+.value b{font-size:38px;line-height:1.1;letter-spacing:-1.7px;color:var(--accent)}
+.link{color:var(--accent);gap:8px;font-weight:650;font-size:14px}
+.art{position:absolute;width:40%;right:2%;bottom:7%;pointer-events:none}
+section{margin:26px 0 20px}.head{padding:22px 26px}.head h2{font-size:20px}
+.head button{border:none;color:#31536e;padding:7px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+th,td{border-top:1px solid #e4eaf0;padding:16px 26px}
+thead th{padding-block:11px;background:#f7f9fb;color:#53687c;font-size:12px;font-weight:600}
+tbody th{font-weight:620}.home{gap:13px}.building{display:grid;place-items:center;background:#eff4fa;color:#426384;border-radius:10px;width:39px;height:39px;flex:none}
+td a{color:#245c99;font-weight:550}td a:hover,footer a:hover{text-decoration:underline}
+.meter{gap:14px;color:#106d62}.track{width:105px;height:8px;border-radius:6px;background:#e4ecee;overflow:hidden}.track i{display:block;background:#15998a;height:100%;border-radius:6px}
+.foot{padding:15px 26px;border-top:1px solid #e4eaf0;font-size:12px;color:#53697c}
+footer{font-size:12px;padding:0 0 32px}dialog{max-width:min(480px,94vw);color:inherit;padding:28px;overflow:auto}dialog p{margin:15px 0}dialog::backdrop{background:#0c263c70}dialog a{color:#165696;text-decoration:underline}
+@media(max-width:990px){.bar{gap:4%}nav{gap:16px}.org span{display:none}.art{width:34%}td,th{padding:14px}.track{width:65px}.card{padding:22px 18px}}
+@media(max-width:760px){.bar{height:auto;flex-wrap:wrap;padding-top:12px}.org span{display:inline}nav{order:3;width:100%;height:48px;gap:20px;font-size:13px}.cards{grid-template-columns:1fr;gap:14px}.title{margin:24px 0 18px}.title button span,.building,thead{display:none}.title button{padding:9px}.title p{font-size:13px}.art{max-width:178px;width:35%;right:0;bottom:3%}.card h2{font-size:19px}.card p{font-size:12px}.value{margin:18px 0}.value b{font-size:32px}section{margin-top:16px}.head,.foot{padding:14px 16px}.head h2{font-size:17px}.head button{font-size:12px;padding:0}table,tbody,td,th{display:block}tr{display:grid;grid-template-columns:1fr 1fr;padding:14px 16px;gap:12px;border-top:1px solid #dae3ec}td,th{border:0;padding:0;font-size:13px}tbody th{grid-column:1/-1;font-size:15px}td:last-child{grid-column:1/-1}td:before{display:block;content:attr(data-label);font-size:11px;color:#53697c;margin-bottom:4px}.meter{gap:7px}.track{width:48px}footer{display:grid;gap:5px}}
+@media(max-width:410px){.org i{display:none}.org{font-size:11px}.brand{font-size:18px}nav{gap:12px;font-size:12px}.art{width:30%}.link{font-size:13px}.value{font-size:12px}}
+@media print{body{background:white;print-color-adjust:exact}button,nav,.org{display:none}.cards,section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="./"><svg width="35" height="35" viewBox="0 0 36 36" fill="#63dfc6"><path d="M2 15 18 2l16 13v5L18 8 2 20z"/><rect x="6" y="21" width="6" height="11" rx="1"/><rect x="15" y="14" width="6" height="18" rx="1" fill="white"/><rect x="24" y="19" width="6" height="13" rx="1"/></svg><div>LTC <span>Insights</span></div></a>
+<nav><a href="./" aria-current="page">Overview</a><a href="inspections/">Inspections</a><a href="quality-indicators/">Quality indicators</a></nav>
+<div class="org"><span>County of Lambton</span><i>CL</i></div></div></header>
+<main>
+<div class="title"><div><h1>Executive overview</h1><p>Inspection history and quality outcomes across three long-term care homes.</p></div>
+<button onclick="print()" aria-label="Print overview"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8V3h12v5M6 18H2V8h20v10h-4M6 14h12v8H6zM17 11h2"/></svg><span>Print overview</span></button></div>
+<div class="cards">
+<a class="card" href="inspections/"><h2>Inspection Explorer</h2><p>Ontario Ministry of Long-Term Care</p>
+<div class="value"><b id="count">—</b><div>Inspection reports<small id="range"></small></div></div>
+<div class="link">Explore inspections &nbsp; →</div>
+<svg class="art" viewBox="0 0 220 180" aria-hidden="true">
+<ellipse cx="115" cy="163" rx="88" ry="8" fill="#cfe1f8"/>
+<g transform="rotate(12 117 92)"><rect x="76" y="23" width="102" height="130" rx="10" fill="#94bdf1"/></g>
+<g transform="rotate(-7 98 90)"><rect x="45" y="18" width="104" height="139" rx="10" fill="#3779cc"/><rect x="52" y="25" width="90" height="124" rx="6" fill="white"/>
+<rect x="75" y="12" width="45" height="20" rx="6" fill="#1a5096"/><path stroke="#b6d2f5" stroke-width="6" stroke-linecap="round" d="M89 57h37M89 84h37M89 111h29M68 132h45"/>
+<path d="M64 56l5 5 9-11M64 83l5 5 9-11M64 110l5 5 9-11" stroke="#367acf" stroke-width="4" fill="none" stroke-linejoin="round"/></g>
+<path d="M162 124l31 31" stroke="#153f79" stroke-width="15" stroke-linecap="round"/><circle cx="140" cy="102" r="34" fill="#dcf4ff" fill-opacity=".85" stroke="#2058a1" stroke-width="8"/><path d="M119 100q3-16 19-18" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/></svg></a>
+<a class="card" href="quality-indicators/"><h2>Quality Indicators</h2><p>Canadian Institute for Health Information</p>
+<div class="value"><b id="measures">—</b><div>Clinical indicators<small id="years"></small></div></div>
+<div class="link">Compare outcomes &nbsp; →</div>
+<svg class="art" viewBox="0 0 220 180" aria-hidden="true">
+<ellipse cx="113" cy="159" rx="96" ry="9" fill="#bce9df"/>
+<rect x="29" y="28" width="164" height="125" rx="13" fill="#9bdaca"/><rect x="24" y="22" width="164" height="126" rx="13" fill="#fff" stroke="#9bdaca" stroke-width="2"/>
+<path d="M41 49H171M41 75H171M41 101H171M41 127H171" stroke="#d6edea" stroke-width="2"/>
+<path d="M42 81L83 54 124 70 166 44" stroke="#0a8173" fill="none" stroke-width="4"/>
+<g fill="white" stroke="#0a8173" stroke-width="4"><circle cx="42" cy="81" r="5"/><circle cx="83" cy="54" r="5"/><circle cx="124" cy="70" r="5"/><circle cx="166" cy="44" r="5"/></g>
+<g fill="#55c7b2"><rect x="42" y="98" width="21" height="30" rx="3"/><rect x="77" y="79" width="21" height="49" rx="3"/><rect x="112" y="89" width="21" height="39" rx="3"/><rect x="147" y="65" width="21" height="63" rx="3"/></g>
+<circle cx="174" cy="130" r="32" fill="#087568"/><path d="M151 131h11l7-15 9 28 7-13h12" stroke="white" stroke-width="4" stroke-linejoin="round" fill="none"/></svg></a></div>
+<section><div class="head"><h2>Care home summary</h2><button onclick="document.querySelector('dialog').showModal()">ⓘ &nbsp; About the data</button></div>
+<table><thead><tr><th>Care home</th><th>Reports</th><th>Latest inspection report</th><th>At or better than peers <span id="fy"></span></th></tr></thead><tbody id="rows"></tbody></table>
+<div class="foot" id="note" role="status">Loading home comparisons…</div></section>
+</main>
+<footer><span>LTC Insights &nbsp; · &nbsp; Independent public data demo</span><span id="dates"></span></footer>
+<dialog aria-label="About the data"><h2>About the data</h2><p>Report counts include every indexed Ministry inspection report for each home, including reports without findings. Select a count to see the full list or a date to open the latest record.</p><p>Each quality indicator is compared with the median of that home’s matched Ontario peers for the fiscal year shown. Higher is favourable for improved physical functioning. Lower is favourable for the other eight measures. Ties count and missing comparisons are excluded.</p><p>The count gives each measure equal weight. It does not establish statistical significance or rank the homes. Inspection and quality data cover different periods.</p><p><a href="quality-indicators/?view=groups">Review matched peer groups →</a></p><form method="dialog"><button>Close</button></form></dialog>
+<script src="overview.js"></script>
+</body></html>
