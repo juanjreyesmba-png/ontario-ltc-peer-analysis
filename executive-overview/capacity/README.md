@@ -8,7 +8,7 @@ The regional directory lists ten local homes. The County operates Lambton Meadow
 
 Each row of observations.csv records a dated Ontario Ministry home profile. The source column links to the English or French page consulted. The two language versions can reflect different reporting dates. The date in the row is the reported date, not the retrieval date. Ministry pages change over time. December 15, 2026 is the review date for the initial snapshot. There are 18 observations across 10 homes, with gaps. This is not a continuous monthly series.
 
-The default shows the latest observation collected for each County-operated home. Group waitlist metrics are withheld across mixed dates. On a single date, totals cover only displayed homes. Entries per bed divides total entries by total licensed beds. Applicants can choose up to five homes, so entry totals can count people multiple times. Licensed beds do not measure vacancies. The added-bed slider holds entries fixed and does not forecast waiting times. Export view downloads the displayed observations, excluding the hypothetical scenario.
+The default shows the latest observation collected for each County-operated home. Group waitlist metrics are withheld across mixed dates. On a single date, totals cover only displayed homes. Entries per bed divides total entries by total licensed beds. Applicants can choose up to five homes, so entry totals can count people multiple times. Licensed beds do not measure vacancies. Export view downloads the displayed observations.
 
 ## Refresh
 
